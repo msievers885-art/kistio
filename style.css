@@ -1,0 +1,27 @@
+:root{--paper:#F6F3EE;--ink:#1D1B18;--kraft:#C9A36D;--petrol:#0E6F6C;--muted:#6b645b;--line:#e3dccf}
+@media (prefers-color-scheme:dark){:root{--paper:#171513;--ink:#f1ece4;--muted:#a79f93;--line:#2e2a25;--petrol:#3fb3ad}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{border-bottom:1px solid var(--line)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:.02em;color:var(--ink);text-decoration:none}
+.logo span.box{width:30px;height:30px;border-radius:7px;background:var(--kraft);display:inline-block;position:relative}
+.logo span.box:after{content:"";position:absolute;left:6px;right:6px;top:12px;height:3px;background:var(--ink);border-radius:2px}
+nav a{color:var(--petrol);text-decoration:none;margin-left:16px;font-weight:600}
+nav a:first-child{margin-left:0}
+main{padding:28px 0 48px}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px}
+h2{font-size:22px;margin:36px 0 8px}
+h3{font-size:18px;margin:24px 0 4px}
+a{color:var(--petrol)}
+.lead{font-size:19px;color:var(--muted);margin-top:0}
+.card{background:rgba(201,163,109,.14);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:20px 0}
+.btn{display:inline-block;background:var(--petrol);color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600;margin:4px 8px 4px 0}
+.ph{background:#ffe8a3;color:#1D1B18;padding:0 4px;border-radius:4px}
+small,.muted{color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+footer{border-top:1px solid var(--line);padding:20px 0 40px;font-size:15px;color:var(--muted)}
+footer a{color:var(--muted);margin-right:16px}
