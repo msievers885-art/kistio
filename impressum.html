@@ -7,6 +7,7 @@
 <meta name="description" content="Impressum der App Kistio.">
 <title>Kistio – Impressum</title>
 <link rel="stylesheet" href="style.css">
+<style>.kc-r{unicode-bidi:bidi-override;direction:rtl}</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -20,7 +21,7 @@
 <p>Michel Sievers<br>Wietzer Weg 1<br>29323 Jeversen<br>Deutschland</p>
 
 <h2>Kontakt</h2>
-<p>E-Mail: <a href="mailto:info@passion-media.de">info@passion-media.de</a><br>Telefon: +49 176 83338143</p>
+<p>E-Mail: <span class="kc-r" data-kc="ZWQuYWlkZW0tbm9pc3NhcEBvZm5p" data-kt="mail">ed.aidem-noissap@ofni</span><br>Telefon: <span class="kc-r" data-kc="MzQxODMzMzggNjcxIDk0Kw==" data-kt="tel">34183338 671 94+</span></p>
 <h2>Haftung für Links</h2>
 <p>Diese Seiten enthalten Links zu Websites Dritter (zum Beispiel Apple, Anthropic, Google, OpenAI). Für deren Inhalte sind ausschließlich die jeweiligen Betreiber verantwortlich. Bei Bekanntwerden von Rechtsverletzungen werden solche Links umgehend entfernt.</p>
 <h2>Schriften</h2>
@@ -30,5 +31,6 @@
 <footer><div class="wrap">
 <a href="index.html">Hilfe &amp; Support</a><a href="hilfe/">Anleitung</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a>
 </div></footer>
+<script>document.querySelectorAll("[data-kc]").forEach(function(e){var v=atob(e.getAttribute("data-kc")).split("").reverse().join(""),t=e.getAttribute("data-kt"),h=(t=="tel"?"tel:"+v.replace(/[^+0-9]/g,""):"mailto:"+v);if(e.tagName=="A"){e.href=h;return}var a=document.createElement("a");a.href=h;a.textContent=v;e.replaceWith(a)});</script>
 </body>
 </html>

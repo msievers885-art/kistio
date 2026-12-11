@@ -7,6 +7,7 @@
 <meta name="description" content="Support for the Kistio app.">
 <title>Kistio – Support</title>
 <link rel="stylesheet" href="style.css">
+<style>.kc-r{unicode-bidi:bidi-override;direction:rtl}</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -18,7 +19,7 @@
 <h1>Kistio – Support</h1>
 <p class="lead">Kistio is a home inventory app for iPhone and iPad. Every box gets a QR label; scan it to see what's inside. The app is currently available in German only.</p>
 <h2>Contact</h2>
-<p>Questions, bugs or ideas? Email <a href="mailto:info@passion-media.de">info@passion-media.de</a> (English or German). Please mention your device, iOS version and what happened.</p>
+<p>Questions, bugs or ideas? Email <span class="kc-r" data-kc="ZWQuYWlkZW0tbm9pc3NhcEBvZm5p" data-kt="mail">ed.aidem-noissap@ofni</span> (English or German). Please mention your device, iOS version and what happened.</p>
 <h2>FAQ</h2>
 <h3>What does Kistio cost?</h3>
 <p>One room is free, with no ads. Unlimited rooms are a one-time in-app purchase, no subscription, shared via Family Sharing. After switching devices, tap “Käufe wiederherstellen” (Restore Purchases) in Settings.</p>
@@ -33,5 +34,6 @@
 <footer><div class="wrap">
 <a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="impressum.html">Legal notice (Impressum)</a><a href="index.html">Deutsch</a>
 </div></footer>
+<script>document.querySelectorAll("[data-kc]").forEach(function(e){var v=atob(e.getAttribute("data-kc")).split("").reverse().join(""),t=e.getAttribute("data-kt"),h=(t=="tel"?"tel:"+v.replace(/[^+0-9]/g,""):"mailto:"+v);if(e.tagName=="A"){e.href=h;return}var a=document.createElement("a");a.href=h;a.textContent=v;e.replaceWith(a)});</script>
 </body>
 </html>

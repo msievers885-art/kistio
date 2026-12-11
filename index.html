@@ -7,6 +7,7 @@
 <meta name="description" content="Hilfe, Anleitung und Kontakt zur App Kistio.">
 <title>Kistio – Hilfe & Support</title>
 <link rel="stylesheet" href="style.css">
+<style>.kc-r{unicode-bidi:bidi-override;direction:rtl}</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -19,10 +20,10 @@
 <p class="lead">Kistio ist eine App für iPhone und iPad, mit der du Kisten, Fächer und Regale im Haushalt inventarisierst. Jede Kiste bekommt ein Etikett mit QR-Code. Scannst du den Code, siehst du sofort, was drin ist.</p>
 
 <a class="btn" href="hilfe/">Anleitung öffnen</a>
-<a class="btn" href="mailto:info@passion-media.de">Support per E-Mail</a>
+<a class="btn" href="#" data-kc="ZWQuYWlkZW0tbm9pc3NhcEBvZm5p" data-kt="mail">Support per E-Mail</a>
 
 <h2>Kontakt</h2>
-<p>Fragen, Fehler oder Wünsche? Schreib eine E-Mail an <a href="mailto:info@passion-media.de">info@passion-media.de</a>. Bitte nenne kurz dein Gerät (iPhone oder iPad), die iOS-Version und was passiert ist. Schick bitte keine Fotos vom Inhalt deiner Kisten mit, wenn sie für die Frage nicht nötig sind.</p>
+<p>Fragen, Fehler oder Wünsche? Schreib eine E-Mail an <span class="kc-r" data-kc="ZWQuYWlkZW0tbm9pc3NhcEBvZm5p" data-kt="mail">ed.aidem-noissap@ofni</span>. Bitte nenne kurz dein Gerät (iPhone oder iPad), die iOS-Version und was passiert ist. Schick bitte keine Fotos vom Inhalt deiner Kisten mit, wenn sie für die Frage nicht nötig sind.</p>
 
 <h2>Häufige Fragen</h2>
 <h3>Brauche ich einen Etikettendrucker?</h3>
@@ -44,5 +45,6 @@
 <footer><div class="wrap">
 <a href="index.html">Hilfe &amp; Support</a><a href="hilfe/">Anleitung</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a>
 </div></footer>
+<script>document.querySelectorAll("[data-kc]").forEach(function(e){var v=atob(e.getAttribute("data-kc")).split("").reverse().join(""),t=e.getAttribute("data-kt"),h=(t=="tel"?"tel:"+v.replace(/[^+0-9]/g,""):"mailto:"+v);if(e.tagName=="A"){e.href=h;return}var a=document.createElement("a");a.href=h;a.textContent=v;e.replaceWith(a)});</script>
 </body>
 </html>
